@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#10291f" />
+    <meta
+      name="description"
+      content="Send a joyful Christmas greeting and count down to the holiday."
+    />
+    <title>Christmas Wishes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=pro-festive-v2" />
+  </head>
+  <body class="intro-active">
+    <section class="touch-intro" id="touchIntro">
+      <button
+        class="touch-trigger"
+        id="startGreeting"
+        type="button"
+        aria-label="Touch this to start Jingle Bells and open the Christmas page"
+      >
+        <span class="welcome-doors" aria-hidden="true">
+          <span class="welcome-door welcome-door-left">
+            <span class="welcome-window"><i></i><i></i><i></i><i></i></span>
+            <span class="welcome-panel"></span>
+            <span class="welcome-knob"></span>
+          </span>
+          <span class="welcome-door welcome-door-right">
+            <span class="welcome-window"><i></i><i></i><i></i><i></i></span>
+            <span class="welcome-panel"></span>
+            <span class="welcome-knob"></span>
+          </span>
+          <span class="welcome-santa">🎅</span>
+        </span>
+        <span class="welcome-copy">
+          <span class="welcome-eyebrow">A Christmas surprise awaits</span>
+          <span class="welcome-title">Touch This</span>
+          <span class="welcome-arrow" aria-hidden="true">↓</span>
+          <span class="welcome-hint">to open your Christmas wish</span>
+        </span>
+      </button>
+    </section>
+
+    <div class="decor-column decor-left" aria-hidden="true">
+      <span>🍪</span><span>🎅</span><span>🎄</span><span>🎁</span><span>🔔</span>
+      <span>🧑‍🎄</span><span>🎄</span><span>❄️</span><span>🧦</span><span>🍪</span>
+    </div>
+    <div class="decor-column decor-right" aria-hidden="true">
+      <span>🧑‍🎄</span><span>🎁</span><span>🎄</span><span>🔔</span><span>🎅</span>
+      <span>❄️</span><span>🎄</span><span>🍪</span><span>🧦</span><span>🎁</span>
+    </div>
+
+    <main class="page" id="pageContent" aria-hidden="true" inert>
+      <header class="page-header">
+        <a class="brand" href="#" aria-label="Christmas Wishes home">
+          <span class="brand-star" aria-hidden="true">✦</span>
+          <span class="brand-name">Noël</span>
+          <span class="brand-caption">CHRISTMAS WISHES</span>
+        </a>
+        <button class="music-button" id="musicButton" type="button" aria-pressed="false">
+          <span aria-hidden="true">♫</span>
+          <span id="musicLabel">Play Jingle Bells</span>
+        </button>
+      </header>
+
+      <section class="greeting" aria-labelledby="wishTitle">
+        <p class="season-label"><span aria-hidden="true">✦</span> Season's greetings <span aria-hidden="true">✦</span></p>
+        <p class="recipient-name" id="recipientGreeting" aria-live="polite">
+          Christmas Wishes
+        </p>
+        <h1 class="merry-title" id="wishTitle" aria-label="Merry Christmas">
+          <span class="merry-word">Merry</span>
+          <span class="christmas-word">Christmas</span>
+        </h1>
+        <p class="advance-title">Wishing you joy in advance</p>
+
+        <section class="countdown" role="timer" aria-label="Countdown to Christmas" aria-live="off">
+          <p class="countdown-label" id="countdownLabel">Christmas is coming in</p>
+          <div class="countdown-units" id="countdownUnits">
+            <div class="countdown-unit">
+              <span class="countdown-number" id="countdownDays">--</span>
+              <span class="countdown-caption">Days</span>
+            </div>
+            <div class="countdown-separator" aria-hidden="true">:</div>
+            <div class="countdown-unit">
+              <span class="countdown-number" id="countdownHours">--</span>
+              <span class="countdown-caption">Hours</span>
+            </div>
+            <div class="countdown-separator" aria-hidden="true">:</div>
+            <div class="countdown-unit">
+              <span class="countdown-number" id="countdownMinutes">--</span>
+              <span class="countdown-caption">Minutes</span>
+            </div>
+            <div class="countdown-separator" aria-hidden="true">:</div>
+            <div class="countdown-unit">
+              <span class="countdown-number" id="countdownSeconds">--</span>
+              <span class="countdown-caption">Seconds</span>
+            </div>
+          </div>
+        </section>
+
+        <div class="festive-scene" aria-hidden="true">
+          <span class="scene-tree">🎄</span>
+          <span class="scene-gift">🎁</span>
+          <span class="scene-santa">🎅</span>
+          <span class="scene-cookie">🧸</span>
+          <span class="scene-sparkle">✦</span>
+        </div>
+
+        <p class="wish-message">
+          May your Christmas be filled with love, laughter, and little moments of magic.
+        </p>
+        <button class="share-button" id="wishButton" type="button">
+          <span aria-hidden="true">✉</span>
+          <span>Share your Christmas wish</span>
+        </button>
+        <dialog class="social-share" id="socialShare" aria-labelledby="socialTitle">
+          <div class="social-dialog-heading">
+            <p class="social-title" id="socialTitle">Choose where to share your wish</p>
+            <button class="dialog-close" id="closeShareDialog" type="button" aria-label="Close sharing options">
+              &times;
+            </button>
+          </div>
+          <div class="social-options">
+            <a
+              class="social-link whatsapp-link"
+              id="whatsappShare"
+              href="https://wa.me/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="social-icon" aria-hidden="true">✆</span>
+              <span>WhatsApp</span>
+            </a>
+            <a
+              class="social-link facebook-link"
+              id="facebookShare"
+              href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="social-icon facebook-icon" aria-hidden="true">f</span>
+              <span>Facebook</span>
+            </a>
+          </div>
+        </dialog>
+      </section>
+    </main>
+
+    <footer class="name-dock" id="nameDock" aria-label="Personalize your greeting" aria-hidden="true" inert>
+      <form class="name-form" id="nameForm">
+        <label class="sr-only" for="senderName">Enter your name</label>
+        <input
+          id="senderName"
+          name="name"
+          type="text"
+          maxlength="60"
+          autocomplete="name"
+          placeholder="Enter your name to personalize..."
+        />
+        <button class="go-button" type="submit">
+          <span aria-hidden="true">👉</span> GO
+        </button>
+      </form>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="script.js?v=pro-festive-v2"></script>
+  </body>
+</html>
